@@ -1,23 +1,12 @@
 import logo from './logo.svg';
 import './App.css';
+import VirtualizedList from './components/VirtualizedList';
+import { DATA_LIST } from './constants/list';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <VirtualizedList dataList={DATA_LIST} height={400} width={300} itemHeight={25}/>
     </div>
   );
 }
